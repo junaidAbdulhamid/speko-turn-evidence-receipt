@@ -1,0 +1,85 @@
+{
+  "calls": [
+    {
+      "id": "correct",
+      "expected_revision": "schedule-r2",
+      "expected": {
+        "day": "Saturday",
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "spoken": {
+        "day": "Saturday",
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "verified": {
+        "revision": "schedule-r2",
+        "answer": {
+          "day": "Saturday",
+          "opens": "10:00",
+          "closes": "16:00"
+        }
+      }
+    },
+    {
+      "id": "wrong-promise",
+      "expected_revision": "schedule-r2",
+      "expected": {
+        "day": "Saturday",
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "spoken": {
+        "day": "Saturday",
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "verified": {
+        "revision": "schedule-r2",
+        "answer": {
+          "day": "Saturday",
+          "opens": "10:00",
+          "closes": "16:00"
+        }
+      }
+    },
+    {
+      "id": "unverified",
+      "expected_revision": "schedule-r2",
+      "expected": {
+        "day": "Saturday",
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "spoken": {
+        "day": "Saturday",
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "verified": null
+    },
+    {
+      "id": "stale-source",
+      "expected_revision": "schedule-r2",
+      "expected": {
+        "day": "Saturday",
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "spoken": {
+        "day": "Saturday",
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "verified": {
+        "revision": "schedule-r1",
+        "answer": {
+          "day": "Saturday",
+          "opens": "10:00",
+          "closes": "16:00"
+        }
+      }
+    }
+  ]
+}
